@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sysruna Maintainers
 
-<!--
-**sysruna-maintainers/sysruna-maintainers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/Sysruna"><img src="https://img.shields.io/badge/Organization-Sysruna-0ea5e9?style=flat-square" alt="Sysruna" /></a>
+  <a href="https://www.sysruna.com"><img src="https://img.shields.io/badge/Website-sysruna.com-22d3ee?style=flat-square" alt="Website" /></a>
+  <a href="mailto:space@sysruna.com"><img src="https://img.shields.io/badge/Contact-space%40sysruna.com-10b981?style=flat-square" alt="Contact" /></a>
+</p>
 
-Here are some ideas to get you started:
+Official stewardship and automation account for the **[`Sysruna`](https://github.com/Sysruna)** open-source ecosystem — maintaining open security protocols, shared JSON Schema contracts, and standalone AI agent building blocks under `Apache-2.0` and `DCO 1.1`.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Main Organization**: [github.com/Sysruna](https://github.com/Sysruna)
+- **Website & Portal**: [www.sysruna.com](https://www.sysruna.com)
+- **Security & Contact**: [space@sysruna.com](mailto:space@sysruna.com)
